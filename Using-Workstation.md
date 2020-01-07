@@ -6,6 +6,10 @@ and visiting scholars. Since this is a shared resource,
 we would like to provide a few tips for you to better leveraging the resources and at same time,
 not affect others working with the workstations.
 
+## Python
+
+- Always use virtual environment, or Anaconda to manage project environment. Don't use the default Python2/3 installation on the workstation.
+
 ## CPU
 - If you need to run some tasks with a significant CPU load, please first consider
 to use your own desktop provided in the lab. Your desktop provided by our lab actually has a pretty decent configuration.
