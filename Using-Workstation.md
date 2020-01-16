@@ -6,6 +6,10 @@ and visiting scholars. Since this is a shared resource,
 we would like to provide a few tips for you to better leveraging the resources and at same time,
 not affect others working with the workstations.
 
+## THE ONLY LAW
+
+DON'T run your program with `root`. We will kill your process without any notification.
+
 ## Python
 
 - Always use virtual environment, or Anaconda to manage project environment. Don't use the default Python2/3 installation on the workstation.
