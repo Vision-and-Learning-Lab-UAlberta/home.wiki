@@ -8,11 +8,11 @@ not affect others working with the workstations.
 
 ## THE ONLY LAW
 
-DON'T run your program with `root`. We will kill your process without any notification.
+DON'T run your program with `root` even if you are a sudoer. We will kill your process without any notification.
 
 ## Python
 
-- Always use virtual environment, or Anaconda to manage project environment. Don't use the default Python2/3 installation on the workstation.
+- Always use virtual environment, or Anaconda to manage project environment. Don't use the default Python2/3 installation on the workstation. As you may noticed, most of the accounts do not have root access therefore you cannot install anything for the Python comes with the Ubuntun installation.
 
 ## CPU
 - If you need to run some tasks with a significant CPU load, please first consider
@@ -20,7 +20,7 @@ to use your own desktop provided in the lab. Your desktop provided by our lab ac
 
 ![image](https://user-images.githubusercontent.com/14886380/71858241-b99d8000-30a7-11ea-973a-aebb73405e31.png)
 
-- It is **totally fine** to use the workstation to run heavy tasks with CPU, just remember to talk to the members who share the same machine.
+- It is **totally fine** to use the workstation to run heavy tasks with CPU, but you should talk to the members who share the same machine through our WhatsApp group. If no one has problem with that, then you can proceed and use it for 1~2 days. But we still prioritise GPU utilization for the workstations. 
 - [PyTorch Specific] If you are using PyTorch, you may need to do the following at the beginning of your code base to avoid PyTorch's buggy dataloader abuse the entire CPU.
 
     ```python
@@ -29,6 +29,8 @@ to use your own desktop provided in the lab. Your desktop provided by our lab ac
     ```
 
 - [PyTorch Specific] Always set `pin_memory` to `False` when creating a dataloader, otherwise the dataloader can take all the cores in CPU and have multiple duplication in the memory.
+
+- [PyTorch Specific] **Do not use multiprocessing lib in the PyTorch package**, they are just stupid wrapper of Python's even more stupid multiprocessing module.
 
 ## GPU
 - Try to run your task on a single GPU if it is enough. A simple workaround is injecting this piece of code at the beginning of your code base.
